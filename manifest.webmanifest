@@ -1,0 +1,9 @@
+{
+  "name": "classess School Timetable",
+  "short_name": "classess",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#172554",
+  "description": "School timetable planner for Grades 4 to 7"
+}
